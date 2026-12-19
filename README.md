@@ -1,48 +1,8 @@
-<div align=center>
-  
-![header](https://capsule-render.vercel.app/api?type=waving&color=b8df92&height=300&section=header&text=aellxx&fontSize=80&fontColor=e7e7e7)
+Hello! My name is Ael (pronounced eye-Yelle), and I am an ex-SWE turned Master's in CS student @ Johns Hopkins. 
 
-</div>
-
-<p align="center">
-  <a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Faellxx&count_bg=%2385C744&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/></a>
-</p>
-
-<div align=center>
-  <h1>Welcome to my page!</h1>
-  <p>Hello! I'm Ael, an ex-swe turned master's in CS student @ Hopkins.</p>
-</div>
-
-<h2 align="center">Things I code with</h2>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img  src="https://skillicons.dev/icons?i=py,ts,js,postgres,aws,pytorch,angular,react,supabase,firebase,nodejs,html,css,heroku,git&perline=5" />
-  </a>
-</p>
-
-<h2 align="center">My Interests</h2>
-<p align="center">Cloud Computing</p>
-<p align="center">Machine Learning</p>
-<p align="center">Cloud Architecture Design</p>
-
-
-<h2 align="center">Let's Connect!</h2>
-<p align="center">
-  <a href="https://www.linkedin.com/in/aellee/">
-    <img  src="https://skillicons.dev/icons?i=linkedin&perline=5" />
-  </a>
-</p>
-<!--
-**aellxx/aellxx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Primary tools in my toolbox: Python, PyTorch, Pandas, AWS, C#/.NET
+- Interests: Human-Machine interaction in trauma surgery and emergency medicine, Embodied AI, HCI/HRI
+- Connect:
+  - Linkedin: [https://www.linkedin.com/in/aellee/](https://www.linkedin.com/in/aellee/)
+  - Personal Blog: [typed-by ael](https://aellxx.dev)
+  - Email: [alee329@jh.edu](mailto:alee329@jh.edu)
