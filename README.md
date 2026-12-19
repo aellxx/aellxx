@@ -10,7 +10,7 @@
 
 <div align=center>
   <h1>Welcome to my page!</h1>
-  <p>Hello! I'm Ael(she/her), a fullstack developer intern and a senior undergraduate majoring in computer science.</p>
+  <p>Hello! I'm Ael, an ex-swe turned master's in CS student @ Hopkins.</p>
 </div>
 
 <h2 align="center">Things I code with</h2>
